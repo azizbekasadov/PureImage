@@ -27,6 +27,10 @@ final class AppCoordinatorTests: XCTestCase {
         
     }
     
+    func test_start_setsRootAndStartsMainFlow() {
+        
+    }
+    
     // MARK: - Checking Idempotence of the flow logic
     
     func test_start_isIdempotent() {
@@ -38,14 +42,42 @@ final class AppCoordinatorTests: XCTestCase {
     }
     
     // MARK: - Order check
-    
+    func test_start_setsRootBeforeChildStart() {
+        
+    }
     
     // MARK: - Threading check
-    
-    
-    // MARK: - Failable cases
+    func test_start_callsRouterOnMainThread() {
+        
+    }
     
     // MARK: - Leaks Checks
     
+    func test_start_retainsChildCoordinator() {
+        
+    }
     
+    func test_stop_releasesChildCoordinator() {
+        
+    }
+    
+    func test_start_usesProvidedWindowInstance() {
+        
+    }
+    
+    func test_start_handlesFactoryFailureWithoutRouting() {
+        
+    }
+    
+    func test_start_isResilientToRouterReentrancy() {
+        
+    }
+    
+    func test_start_isSafeUnderConcurrentCalls() {
+        
+    }
+    
+    func test_noRetainCycle_routerAndCoordinatorDeallocate() {
+        
+    }
 }
