@@ -6,3 +6,13 @@
 //
 
 import Foundation
+import AppKit
+
+public typealias ViewController = NSViewController
+
+public protocol Router: AnyObject {
+    func setRoot(
+        _ viewController: ViewController,
+        in window: NSWindow
+    )
+}

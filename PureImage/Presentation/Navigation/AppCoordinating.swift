@@ -1,0 +1,8 @@
+//
+//  AppCoordinating.swift
+//  PureImage
+//
+//  Created by Azizbek Asadov on 19.10.2025.
+//
+
+public protocol AppCoordinating: Coordinator {}
