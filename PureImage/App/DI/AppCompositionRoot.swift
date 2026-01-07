@@ -7,4 +7,6 @@
 
 import Foundation
 
-final class AppCompositionRoot: NSObject {}
+final class AppCompositionRoot: NSObject {
+    
+}
